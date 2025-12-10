@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const BASE_URL = "http://localhost:3500";
+const BASE_URL = "https://ia07-backend-hm9y.onrender.com";
 
 // Public axios instance for login, register, refresh
 export const axiosPublic = axios.create({
